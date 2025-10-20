@@ -1,0 +1,16 @@
+com\mycompany\parcial2\modelo\ReservaEvento.class
+com\mycompany\parcial2\modelo\TipoAula.class
+excepciones\AulaNoDisponibleException.class
+logica\GestorReservas.class
+persistencia\GestonArchivos.class
+com\mycompany\parcial2\Parcial2.class
+com\mycompany\parcial2\modelo\Aula.class
+com\mycompany\parcial2\modelo\EstadoReserva.class
+com\mycompany\parcial2\modelo\Reserva.class
+com\mycompany\parcial2\modelo\TipoEvento.class
+excepciones\EntradaInvalidadException.class
+com\mycompany\parcial2\modelo\ReservaClase.class
+excepciones\FechaInvalidaException.class
+logica\GestorAulas.class
+com\mycompany\parcial2\modelo\Validable.class
+com\mycompany\parcial2\modelo\ReservaPractica.class

@@ -1,0 +1,8 @@
+Top aulas por horas reservadas:
+A1 -> 1 horas
+
+Ocupacion por tipo de aula:
+TEORICA -> 1
+
+Distribucion por tipo de reserva:
+ReservaEvento -> 1
